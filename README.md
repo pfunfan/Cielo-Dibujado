@@ -2,6 +2,10 @@
 
 Una ilustración de un cielo nocturno creado con C++ y Raylib.
 
+## Vista previa
+
+![Cielo Dibujado](images/cielo.png)
+
 ## Características
 
 - Fondo con degradado en tonos azules y morados.
