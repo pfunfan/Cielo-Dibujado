@@ -1,0 +1,20 @@
+# Cielo Dibujado 
+
+Una ilustración de un cielo nocturno creada con C++ y Raylib.
+
+## Características
+
+- Fondo con degradado en tonos azules y morados.
+- Iluminación ambiental con colores suaves.
+- Estrellas generadas aleatoriamente.
+- Luna con iluminación y detalles de cráteres.
+- Nubes dibujadas mediante figuras geométricas.
+
+## Tecnologías
+
+- C++
+- Raylib
+
+## Sobre el proyecto
+
+Proyecto personal realizado para practicar C++ y explorar las herramientas de dibujo 2D de Raylib.
