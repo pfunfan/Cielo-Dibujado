@@ -1,6 +1,6 @@
 # Cielo Dibujado 
 
-Una ilustración de un cielo nocturno creada con C++ y Raylib.
+Una ilustración de un cielo nocturno creado con C++ y Raylib.
 
 ## Características
 
