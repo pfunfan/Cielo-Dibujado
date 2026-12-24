@@ -21,4 +21,4 @@ Una ilustración de un cielo nocturno creado con C++ y Raylib.
 
 ## Sobre el proyecto
 
-Proyecto personal realizado para practicar C++ y explorar las herramientas de dibujo 2D de Raylib.
+Proyecto personal inspirado en la canción cielo dibujado del artista musical cero* y realizado para practicar C++ y explorar las herramientas de dibujo 2D de Raylib.
